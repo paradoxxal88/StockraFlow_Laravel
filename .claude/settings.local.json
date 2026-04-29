@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan *)",
+      "Bash(xargs grep *)",
+      "Skill(schedule)",
+      "Skill(schedule:*)",
+      "Bash(grep -v \"//\")",
+      "Bash(xargs cat *)",
+      "Bash(xargs wc *)"
+    ]
+  }
+}
